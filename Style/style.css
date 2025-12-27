@@ -1,0 +1,142 @@
+html {
+  scroll-behavior: smooth;
+}
+
+* {
+  box-sizing: border-box;
+}
+/* HOME--PAGE */
+/* NavBar transition */
+.fade-in {
+  position: absolute;
+  translate: 0 0;
+  pointer-events: auto;
+  transition: translate 0.7s ease-in-out;
+  z-index: 0;
+}
+.fade-out {
+  position: absolute;
+  translate: 0 -500px;
+  pointer-events: none;
+  transition: translate 0.7s ease-in-out;
+  z-index: 0;
+}
+
+/* Hero Section */
+.hero-section-container {
+  background-image: url("../Resources/Images/hero_section.jpg");
+}
+
+.hero-section-container::before {
+  content: "";
+  position: absolute;
+  background-color: rgba(0, 0, 0, 0.392);
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+}
+
+/* Carousel */
+.swiper {
+  width: 100%;
+  height: max-content;
+  padding: 30px 150px !important;
+}
+
+.swiper-slide {
+  width: 350px !important;
+}
+
+.swiper-pagination-bullet-active {
+  background: #389c9a !important;
+}
+
+@media screen and (max-width: 650px) {
+  .swiper {
+    padding: 20px !important;
+  }
+}
+
+/* Mission Section */
+.mission-section {
+  background-image: url("../Resources/Images/mission_bg.png");
+}
+
+/* NewFeed Section */
+.newfeed--bg {
+  background-image: url("../Resources/Images/newfeed_bg.jpg");
+}
+/* HOME--PAGE */
+
+/* REGISTER--PAGE */
+.register--bg {
+  background-image: url("../Resources/Images/register_bg.jpg");
+}
+/* REGISTER--PAGE */
+
+/* LOGIN--PAGE */
+.login--bg {
+  background-image: url("../Resources/Images/login_bg.jpg");
+}
+
+.login--bg::before {
+  content: "";
+  position: absolute;
+  background-color: rgba(0, 0, 0, 0.17);
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+}
+/* LOGIN--PAGE */
+
+/* ABOUT US--PAGE */
+.about-us-header--bg {
+  background-image: url("../Resources/Images/about us/header_bg.jpg");
+}
+
+.about-us-team--bg {
+  background-image: url("../Resources/Images/about us/team_bg.jpg");
+}
+/* ABOUT US--PAGE */
+
+/* RECIPE_COLLECTION--PAGE */
+.recipe_collection--bg {
+  background-image: url("../Resources/Images/RecipeCollection/recipe_collection_bg.jpg");
+}
+/* RECIPE_COLLECTION--PAGE */
+
+/* CONTACT_US_PAGE */
+.contact_us_bg {
+  background-image: url("../Resources/Images/contact-us/contact_us_bg.jpg");
+}
+/* CONTACT_US_PAGE */
+
+/*  CULINARY_PAGE */
+.culinary-header--bg {
+  background-image: url("../Resources/Images/culinary-resources/culinary_resources_bg.jpg");
+}
+/*  CULINARY_PAGE */
+
+/*  EDUCATIONAL_PAGE */
+.educational-header--bg {
+  background-image: url("../Resources/Images/educational-resources/educational_resources_bg.jpg");
+}
+/*  EDUCATIONAL_PAGE */
+
+/*  EDUCATIONAL_PAGE */
+.edit--bg {
+  background-image: url("../Resources/Images/edit_bg.jpg");
+}
+/*  EDUCATIONAL_PAGE */
+
+/* 
+Element	Tailwind Class
+
+Background	    bg-white
+Accent 1	    bg-teal-500 
+Accent 2		bg-yellow-300
+Text	        text-gray-900 
+Secondary BG		bg-gray-100 
+*/
